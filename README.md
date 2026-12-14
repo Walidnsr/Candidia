@@ -22,7 +22,8 @@
   <a href="#-captures-décran">Captures</a> ·
   <a href="#-configuration">Configuration</a> ·
   <a href="#-confidentialité-et-sécurité">Confidentialité</a> ·
-  <a href="#-faq--dépannage">FAQ</a>
+  <a href="#-faq--dépannage">FAQ</a> ·
+  <a href="docs/DOCUMENTATION_TECHNIQUE.md">Doc technique</a>
 </p>
 
 <p align="center">
@@ -240,10 +241,14 @@ Candidia/
 ├── Creer_raccourci.ps1        # Script utilisé par le .bat ci-dessus
 ├── lancer.sh                  # Lanceur macOS / Linux
 ├── Candidia.ico, Candidia_logo.png
-└── docs/                      # Bannière, démo et captures du README
+└── docs/
+    ├── DOCUMENTATION_TECHNIQUE.md # Fonctionnement interne détaillé
+    └── banner.png, demo.gif, screenshots/
 ```
 
 **Stack** : Python · Streamlit · SDK `anthropic` · `google-api-python-client` + `google-auth-oauthlib`.
+
+Pour comprendre le code avant de le modifier (rubriques, fonctions métier, OAuth, stockage, règles à respecter), lis la **[documentation technique](docs/DOCUMENTATION_TECHNIQUE.md)**.
 
 ---
 
@@ -289,7 +294,7 @@ Candidia est conçu pour des candidatures **ciblées et personnalisées**, pas p
 
 ## 🤝 Contribuer
 
-Les contributions sont les bienvenues :
+Les contributions sont les bienvenues (commence par la [documentation technique](docs/DOCUMENTATION_TECHNIQUE.md)) :
 
 1. Forke le dépôt et crée une branche (`git checkout -b ma-fonctionnalite`)
 2. Commite tes changements (`git commit -m "Ajoute ma fonctionnalité"`)
