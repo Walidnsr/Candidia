@@ -1,0 +1,40 @@
+# ── Données personnelles créées par l'application (ne jamais publier) ──
+config.json
+profil.txt
+profil_details.json
+envoyes.csv
+statuts.json
+contacts_base.csv
+entretiens.csv
+relances.csv
+cv_profil.bin
+photo_utilisateur.bin
+photo_utilisateur.json
+.write_test
+
+# ── Secrets ──
+.env
+*.key
+.streamlit/secrets.toml
+client_secret*.json
+token*.json
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ── Build ──
+build/
+dist/
+*.spec
+
+# ── Système / éditeurs ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
