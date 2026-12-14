@@ -121,28 +121,28 @@ Candidia fait le travail fastidieux et te laisse le dernier mot :
       <p align="center"><b>Contacts et CV</b><br><sub>Import CSV nettoyé automatiquement, CV de campagne</sub></p>
     </td>
     <td valign="top">
+      <img src="docs/screenshots/base-de-donnees.png" alt="Base de données">
+      <p align="center"><b>Base de données</b><br><sub>Tous tes contacts, recherchables et exportables</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <img src="docs/screenshots/relance.png" alt="Relances">
       <p align="center"><b>Relances</b><br><sub>Les candidatures sans réponse, triées par ancienneté</sub></p>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="docs/screenshots/outils.png" alt="Outils">
-      <p align="center"><b>Outils</b><br><sub>Recherche de contacts, coach entretien, lettre de motivation</sub></p>
-    </td>
-    <td valign="top">
-      <img src="docs/screenshots/profil.png" alt="Profil candidat">
-      <p align="center"><b>Profil</b><br><sub>La source de vérité de l'IA, avec ton CV par défaut</sub></p>
-    </td>
-  </tr>
-  <tr>
     <td valign="top">
       <img src="docs/screenshots/configuration.png" alt="Configuration">
       <p align="center"><b>Configuration</b><br><sub>Gmail, clé API, modèle Claude et cadence d'envoi</sub></p>
     </td>
+  </tr>
+  <tr>
     <td valign="top">
-      <img src="docs/screenshots/base-de-donnees.png" alt="Base de données">
-      <p align="center"><b>Base de données</b><br><sub>Tous tes contacts, recherchables et exportables</sub></p>
+      <img src="docs/screenshots/profil.png" alt="Profil candidat">
+      <p align="center"><b>Profil</b><br><sub>La source de vérité de l'IA, avec ton CV par défaut</sub></p>
+    </td>
+    <td valign="top">
+      <img src="docs/screenshots/outils.png" alt="Outils">
+      <p align="center"><b>Outils</b><br><sub>Recherche de contacts, coach entretien, lettre de motivation</sub></p>
     </td>
   </tr>
 </table>
